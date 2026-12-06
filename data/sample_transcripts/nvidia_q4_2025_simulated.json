@@ -1,0 +1,230 @@
+[
+  {
+    "speaker_name": "Simona Jankowski",
+    "speaker_role": "Investor Relations",
+    "section": "prepared",
+    "text": "Good afternoon everyone and welcome to NVIDIA's fourth quarter and fiscal year 2025 earnings conference call. With me today are Jensen Huang, NVIDIA's President and Chief Executive Officer, and Colette Kress, Executive Vice President and Chief Financial Officer. I'd like to remind you that today's call is being webcast live on NVIDIA's Investor Relations website. Today's call may contain forward-looking statements based on current expectations. Actual results could differ materially."
+  },
+  {
+    "speaker_name": "Simona Jankowski",
+    "speaker_role": "Investor Relations",
+    "section": "prepared",
+    "text": "Please refer to the risk factors in our SEC filings for more information. During this call we will present both GAAP and non-GAAP financial measures. A reconciliation of non-GAAP to GAAP measures is included in today's earnings press release. I will now turn the call over to Jensen."
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Thank you, Simona. Q4 was an extraordinary quarter that capped an extraordinary year. Total revenue was $39.3 billion, up 78 percent year over year and up 12 percent sequentially. Data center revenue alone was $30.8 billion, growing 93 percent year over year. We are in the early innings of a $1 trillion infrastructure buildout that will reshape computing over the next decade."
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Blackwell is the most successful product launch in our company's history. We began volume shipping in Q4 and the demand exceeds our ability to supply. Every hyperscaler — Microsoft, Amazon, Google, Meta — is deploying Blackwell at scale. The performance improvement of Blackwell over Hopper is dramatic: 5x the training throughput and 30x the inference throughput for large language model workloads."
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Our gross margin for the quarter was 73.5 percent, which reflects the maturity of our supply chain and the premium our technology commands in the market. As Blackwell ramps, we expect gross margins to remain in the low-to-mid 70s range. The architecture is more complex, so there is a manufacturing learning curve, but we are tracking well."
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Data center is our core and our future. The AI training demand from foundation model companies, from sovereign AI initiatives across over 50 countries, and from enterprise AI deployment is driving a secular shift in data center architecture. The world is building AI factories, not just data centers. Every country wants its own AI infrastructure and NVIDIA is the foundational platform."
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "On software and services: NVIDIA AI Enterprise software is now running on over 200 cloud services from all the major hyperscalers and regional cloud providers. Our CUDA software ecosystem has over 5 million developers and represents an extraordinary moat. The combination of our hardware platform and software ecosystem is what creates sustainable competitive advantage."
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Networking revenue was $3.7 billion this quarter, driven by InfiniBand and our Ethernet-based networking products. As AI clusters grow to hundreds of thousands of GPUs, the networking fabric becomes as important as compute. We are uniquely positioned to offer an end-to-end AI infrastructure stack from chips to networking to software."
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Automotive revenue was $570 million, up 103 percent year over year. Our DRIVE platform is now designed into vehicles from Toyota, Mercedes-Benz, BYD, and Li Auto. The autonomous driving opportunity is immense and NVIDIA is positioned as the central computing platform for next-generation vehicles. We expect automotive to be a multi-billion dollar business within two years."
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "For fiscal year 2025 overall: total revenue was $130.5 billion, up 114 percent year over year. Data center revenue was $115.2 billion. We grew faster than any company in our history and I believe we are set up to continue growing as AI infrastructure investment accelerates globally. The demand signals we see for Blackwell and our next-generation platform are exceptional."
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "I want to be direct about supply. We are supply-constrained on Blackwell. Our supply chain partners — TSMC, SK Hynix, Samsung, Foxconn — are doing extraordinary work. We are ramping production as fast as is physically possible. The lead times for new orders are extended and we are being transparent with customers about this. We are working around the clock to close the supply gap."
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "On competition: AMD has made progress with their MI300 GPU and we take them seriously. The custom chip efforts at Google with TPUs and Amazon with Trainium are real and have captured meaningful workloads at their respective clouds. However, the CUDA ecosystem, the Blackwell architecture, and our full-stack platform create a combination that has proven extremely difficult to replicate. We are accelerating our roadmap — our next-generation architecture after Blackwell is already in development."
+  },
+  {
+    "speaker_name": "Colette Kress",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "Thank you, Jensen. Q4 revenue of $39.3 billion was above our guidance of $37.5 billion. Data center revenue of $30.8 billion grew 93 percent year over year. Gaming revenue was $2.5 billion, down 11 percent year over year as we transitioned channel inventory from prior-generation products to Blackwell-based GeForce RTX 50 series. Professional visualization was $511 million, up 10 percent."
+  },
+  {
+    "speaker_name": "Colette Kress",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "GAAP gross margin was 73.5 percent. Non-GAAP gross margin was 73.6 percent. GAAP operating income was $23.4 billion. Non-GAAP operating income was $25.0 billion. GAAP EPS was $0.89. Non-GAAP EPS was $0.96, above our guidance of $0.92. We generated $19.7 billion in cash from operations during Q4 and returned $8.0 billion to shareholders through share repurchases."
+  },
+  {
+    "speaker_name": "Colette Kress",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "For Q1 fiscal 2026 guidance: we expect revenue of approximately $43.0 billion, plus or minus 2 percent. We expect GAAP and non-GAAP gross margins of approximately 70.6 and 71.0 percent, respectively, reflecting the Blackwell ramp production cost curve. We expect operating expenses of approximately $5.0 billion on a non-GAAP basis. We expect EPS of approximately $0.98 non-GAAP."
+  },
+  {
+    "speaker_name": "Colette Kress",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "Regarding China: as you know, export control restrictions have significantly impacted our ability to ship certain advanced GPU products to China. Our China data center revenue was impacted by export controls and we expect this to continue. We are working to develop products that comply with export regulations, but I want to be clear — the China restriction represents a real headwind to our addressable market."
+  },
+  {
+    "speaker_name": "Colette Kress",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "Our inventory was $8.9 billion at quarter end, up significantly to support the Blackwell demand. Our supply agreements give us confidence in our ability to meet Q1 demand. We have committed purchase obligations of $17.8 billion, which reflects both the strength of demand and our commitment to locking in supply capacity with our manufacturing partners."
+  },
+  {
+    "speaker_name": "Simona Jankowski",
+    "speaker_role": "Investor Relations",
+    "section": "qa",
+    "text": "We will now open the line for questions. Please limit yourself to one question. Operator, please introduce our first caller."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our first question comes from Stacy Rasgon of Bernstein. Your line is open."
+  },
+  {
+    "speaker_name": "Stacy Rasgon",
+    "speaker_role": "Analyst - Bernstein",
+    "section": "qa",
+    "text": "Hi, thanks for taking my question. Jensen, you talked about being supply-constrained on Blackwell. I want to push on this — at $39 billion quarterly revenue and the kind of demand you describe, how should investors think about the ceiling here? And at what point does supply catch up to demand?"
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "qa",
+    "text": "The demand is extraordinary and I want to be careful not to put a ceiling on it. What I can tell you is that supply is ramping every quarter. We will exit fiscal 2026 with substantially more supply than we have today. The Blackwell GB200 NVLink72 rack is an extraordinary system and it requires precision manufacturing — you are essentially building a supercomputer in a standard rack. The supply constraints are temporary but they are real today."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from Vivek Arya of Bank of America. Your line is open."
+  },
+  {
+    "speaker_name": "Vivek Arya",
+    "speaker_role": "Analyst - Bank of America",
+    "section": "qa",
+    "text": "Thank you. I want to ask about China and export restrictions. You mentioned it as a headwind — can you quantify what percentage of revenue China represented before and after the restrictions, and what's your best estimate of the ongoing impact?"
+  },
+  {
+    "speaker_name": "Colette Kress",
+    "speaker_role": "CFO",
+    "section": "qa",
+    "text": "China represented approximately 13 percent of our data center revenue in the quarter, down significantly from historical levels. The export control restrictions, specifically around A100, H100, and now more advanced products, have substantially reduced our addressable market in China. We are developing compliant products for China, but I want to be realistic — the restrictions are meaningful and the China market for our highest-end GPUs is largely closed to us under current regulations."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from C.J. Muse of Cantor Fitzgerald. Your line is open."
+  },
+  {
+    "speaker_name": "C.J. Muse",
+    "speaker_role": "Analyst - Cantor Fitzgerald",
+    "section": "qa",
+    "text": "Thanks. Jensen, I want to ask about customer concentration. Microsoft, Amazon, Google, and Meta are all among your largest customers. Do you worry about the risk of any one of them deploying custom silicon at scale and reducing their NVIDIA purchases? And how should investors think about that risk?"
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "qa",
+    "text": "This is an important question. I want to be nuanced. Our top customers are our largest customers and they are also investing in custom silicon. Both things are true simultaneously. Custom silicon is better for specific, well-defined workloads. NVIDIA's platform is better for the heterogeneous mix of AI workloads — training new models, running inference at scale, deploying diverse model architectures. We have not seen custom silicon deployments reduce NVIDIA purchases at any of our major customers. The aggregate AI compute demand is growing faster than any displacement effect."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from Timothy Arcuri of UBS. Your line is open."
+  },
+  {
+    "speaker_name": "Timothy Arcuri",
+    "speaker_role": "Analyst - UBS",
+    "section": "qa",
+    "text": "Hi. Colette, the gross margin guidance for Q1 is 71 percent, down from 73.5 percent. Can you explain what's driving that step down and how we should think about the margin trajectory as Blackwell matures through the year?"
+  },
+  {
+    "speaker_name": "Colette Kress",
+    "speaker_role": "CFO",
+    "section": "qa",
+    "text": "The gross margin step-down in Q1 reflects the product mix shift to Blackwell NVLink systems, which have higher manufacturing complexity and cost. The GB200 NVLink72 system is a highly integrated, liquid-cooled rack-scale solution and our initial production costs are higher. We expect gross margins to recover toward the mid-70s range as we move through fiscal 2026 and achieve manufacturing scale efficiencies. We are confident this is a temporary trough related to the production ramp."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from Harsh Kumar of Piper Sandler. Your line is open."
+  },
+  {
+    "speaker_name": "Harsh Kumar",
+    "speaker_role": "Analyst - Piper Sandler",
+    "section": "qa",
+    "text": "Jensen, I wanted to ask about the AI inference opportunity. Training has driven a lot of the data center revenue, but inference is where the volume may ultimately be larger. How is NVIDIA positioned for the inference era and is there a margin difference between inference and training workloads?"
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "qa",
+    "text": "Inference is where I get most excited. The number of tokens generated by AI applications is growing exponentially — and every token requires compute. Our Blackwell architecture is exceptional for inference — we designed it to be 30x better than Hopper for large language model inference. The reasoning models like DeepSeek and o3-class models require substantially more inference compute per query than previous models. The inference opportunity is larger than training over time, and we are well-positioned."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from Harlan Sur of JPMorgan. Your line is open."
+  },
+  {
+    "speaker_name": "Harlan Sur",
+    "speaker_role": "Analyst - JPMorgan",
+    "section": "qa",
+    "text": "Thank you. Jensen, can you give us an update on the sustainability of this AI capex cycle? There are concerns that some of the demand is front-loaded — hyperscalers pulling in orders, enterprises buying ahead of need. How do you think about the durability of demand at these levels?"
+  },
+  {
+    "speaker_name": "Jensen Huang",
+    "speaker_role": "CEO",
+    "section": "qa",
+    "text": "I want to be thoughtful here. There are clearly components of demand that are lumpy — you can see that in our own revenue pattern. But the secular drivers are real and durable. AI applications are becoming mission-critical for enterprises. New AI model architectures require more compute, not less. Sovereign AI represents a long-term structural demand from governments that is just beginning. I am confident the underlying demand curve is sustainable over multiple years, though the pace quarter to quarter will not be linear."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "That concludes today's question and answer session. I would now like to turn the call back to Simona Jankowski."
+  },
+  {
+    "speaker_name": "Simona Jankowski",
+    "speaker_role": "Investor Relations",
+    "section": "qa",
+    "text": "Thank you. This concludes today's earnings call. Thank you all for joining NVIDIA's fourth quarter and fiscal year 2025 earnings conference call. A replay will be available on our Investor Relations website. We look forward to speaking with you again next quarter."
+  }
+]

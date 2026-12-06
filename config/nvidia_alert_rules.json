@@ -1,0 +1,75 @@
+{
+  "stream_id": "NVIDIA_Q4_2025_SIMULATED",
+  "company_name": "NVIDIA Corporation",
+  "ticker": "NVDA",
+  "event_type": "earnings_call",
+  "context_window_size": 5,
+  "created_at": "2025-02-26T21:00:00Z",
+  "alert_rules": [
+    {
+      "rule_id": "nvda_001",
+      "rule_name": "Data center and supply demand signals",
+      "stream_id": "NVIDIA_Q4_2025_SIMULATED",
+      "priority": "red",
+      "rule_type": "keyword",
+      "keywords": ["Blackwell", "supply", "demand", "data center", "supply-constrained", "supply constraint"],
+      "speaker_filter": ["CEO", "CFO"],
+      "numeric_patterns": null,
+      "topic_description": "Commentary on Blackwell GPU supply, data center demand, or supply chain constraints that affect revenue trajectory.",
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "nvda_002",
+      "rule_name": "China export restriction risk",
+      "stream_id": "NVIDIA_Q4_2025_SIMULATED",
+      "priority": "yellow",
+      "rule_type": "keyword",
+      "keywords": ["China", "export", "restriction", "export control", "regulation"],
+      "speaker_filter": null,
+      "numeric_patterns": null,
+      "topic_description": null,
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "nvda_003",
+      "rule_name": "Revenue and margin numbers",
+      "stream_id": "NVIDIA_Q4_2025_SIMULATED",
+      "priority": "red",
+      "rule_type": "numeric_threshold",
+      "keywords": ["revenue", "margin", "gross margin", "data center"],
+      "speaker_filter": null,
+      "numeric_patterns": ["\\$\\d+\\.?\\d*\\s*[BbMm]", "\\d+\\.?\\d*\\s*percent", "\\d+\\.?\\d*%"],
+      "topic_description": null,
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "nvda_004",
+      "rule_name": "Customer concentration risk",
+      "stream_id": "NVIDIA_Q4_2025_SIMULATED",
+      "priority": "yellow",
+      "rule_type": "topic",
+      "keywords": ["customer", "concentration", "Microsoft", "Amazon", "Google", "Meta", "custom silicon", "dependency"],
+      "speaker_filter": null,
+      "numeric_patterns": null,
+      "topic_description": "Discussion of customer concentration risk, reliance on hyperscalers, or threat from custom silicon developed by major cloud customers that could reduce NVIDIA GPU purchases.",
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "nvda_005",
+      "rule_name": "Sentiment shift detected",
+      "stream_id": "NVIDIA_Q4_2025_SIMULATED",
+      "priority": "info",
+      "rule_type": "sentiment_shift",
+      "keywords": null,
+      "speaker_filter": null,
+      "numeric_patterns": null,
+      "topic_description": null,
+      "sentiment_threshold": -0.3,
+      "enabled": true
+    }
+  ]
+}

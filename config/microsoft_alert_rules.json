@@ -1,0 +1,75 @@
+{
+  "stream_id": "MICROSOFT_Q2_2025_SIMULATED",
+  "company_name": "Microsoft Corporation",
+  "ticker": "MSFT",
+  "event_type": "earnings_call",
+  "context_window_size": 5,
+  "created_at": "2025-01-29T21:00:00Z",
+  "alert_rules": [
+    {
+      "rule_id": "msft_001",
+      "rule_name": "Azure cloud revenue signal",
+      "stream_id": "MICROSOFT_Q2_2025_SIMULATED",
+      "priority": "red",
+      "rule_type": "keyword",
+      "keywords": ["Azure", "cloud revenue", "growth deceleration", "deceleration"],
+      "speaker_filter": ["CEO", "CFO"],
+      "numeric_patterns": null,
+      "topic_description": "Azure revenue growth rate changes or commentary about cloud revenue trajectory",
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "msft_002",
+      "rule_name": "AI and Copilot adoption",
+      "stream_id": "MICROSOFT_Q2_2025_SIMULATED",
+      "priority": "yellow",
+      "rule_type": "keyword",
+      "keywords": ["Copilot", "AI", "adoption", "artificial intelligence", "OpenAI"],
+      "speaker_filter": null,
+      "numeric_patterns": null,
+      "topic_description": null,
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "msft_003",
+      "rule_name": "Margin percentage mentioned",
+      "stream_id": "MICROSOFT_Q2_2025_SIMULATED",
+      "priority": "red",
+      "rule_type": "numeric_threshold",
+      "keywords": ["margin", "operating margin", "gross margin"],
+      "speaker_filter": null,
+      "numeric_patterns": ["\\d+\\.?\\d*%", "\\$\\d+\\.?\\d*\\s*[BbMm]"],
+      "topic_description": null,
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "msft_004",
+      "rule_name": "Regulatory risk in Europe",
+      "stream_id": "MICROSOFT_Q2_2025_SIMULATED",
+      "priority": "yellow",
+      "rule_type": "topic",
+      "keywords": ["regulatory", "EU", "Europe", "antitrust", "compliance", "regulator"],
+      "speaker_filter": null,
+      "numeric_patterns": null,
+      "topic_description": "Management discussing regulatory risk, antitrust concerns, or compliance obligations in Europe or globally that could affect business operations or product bundling.",
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "msft_005",
+      "rule_name": "Sentiment shift detected",
+      "stream_id": "MICROSOFT_Q2_2025_SIMULATED",
+      "priority": "info",
+      "rule_type": "sentiment_shift",
+      "keywords": null,
+      "speaker_filter": null,
+      "numeric_patterns": null,
+      "topic_description": null,
+      "sentiment_threshold": -0.3,
+      "enabled": true
+    }
+  ]
+}

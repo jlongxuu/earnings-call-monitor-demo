@@ -1,0 +1,88 @@
+{
+  "stream_id": "AAPL_Q1_2025",
+  "company_name": "Apple Inc.",
+  "ticker": "AAPL",
+  "event_type": "earnings_call",
+  "context_window_size": 5,
+  "created_at": "2025-01-30T21:00:00Z",
+  "alert_rules": [
+    {
+      "rule_id": "rule_001",
+      "rule_name": "Revenue guidance language",
+      "stream_id": "AAPL_Q1_2025",
+      "priority": "red",
+      "rule_type": "keyword",
+      "keywords": ["guidance", "outlook", "raised", "lowered", "revised", "below expectations", "above expectations", "headwinds", "tailwinds"],
+      "speaker_filter": ["CEO", "CFO"],
+      "numeric_patterns": null,
+      "topic_description": null,
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "rule_002",
+      "rule_name": "CFO begins speaking",
+      "stream_id": "AAPL_Q1_2025",
+      "priority": "yellow",
+      "rule_type": "speaker_change",
+      "keywords": null,
+      "speaker_filter": ["CFO"],
+      "numeric_patterns": null,
+      "topic_description": null,
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "rule_003",
+      "rule_name": "Margin percentage mentioned",
+      "stream_id": "AAPL_Q1_2025",
+      "priority": "red",
+      "rule_type": "numeric_threshold",
+      "keywords": ["margin", "gross margin", "operating margin"],
+      "speaker_filter": null,
+      "numeric_patterns": ["\\d+\\.?\\d*%", "\\$\\d+[BbMm]?"],
+      "topic_description": null,
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "rule_004",
+      "rule_name": "China / geopolitical risk discussion",
+      "stream_id": "AAPL_Q1_2025",
+      "priority": "yellow",
+      "rule_type": "topic",
+      "keywords": null,
+      "speaker_filter": null,
+      "numeric_patterns": null,
+      "topic_description": "Management expressing uncertainty, risk, or concern about China market performance, regulatory environment, supply chain exposure, or broader geopolitical tensions affecting the business.",
+      "sentiment_threshold": null,
+      "enabled": true
+    },
+    {
+      "rule_id": "rule_005",
+      "rule_name": "Sentiment shift detected",
+      "stream_id": "AAPL_Q1_2025",
+      "priority": "info",
+      "rule_type": "sentiment_shift",
+      "keywords": null,
+      "speaker_filter": null,
+      "numeric_patterns": null,
+      "topic_description": null,
+      "sentiment_threshold": -0.3,
+      "enabled": true
+    },
+    {
+      "rule_id": "rule_006",
+      "rule_name": "Competitive mentions",
+      "stream_id": "AAPL_Q1_2025",
+      "priority": "yellow",
+      "rule_type": "keyword",
+      "keywords": ["Samsung", "Google", "Microsoft", "Meta", "Amazon", "AI", "artificial intelligence", "competitor", "market share"],
+      "speaker_filter": null,
+      "numeric_patterns": null,
+      "topic_description": null,
+      "sentiment_threshold": null,
+      "enabled": true
+    }
+  ]
+}

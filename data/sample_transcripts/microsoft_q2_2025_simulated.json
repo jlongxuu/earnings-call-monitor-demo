@@ -1,0 +1,260 @@
+[
+  {
+    "speaker_name": "Brett Iversen",
+    "speaker_role": "Investor Relations",
+    "section": "prepared",
+    "text": "Good afternoon and welcome to Microsoft's second fiscal quarter 2025 earnings conference call. Today's call is being webcast live and recorded. With me today are Satya Nadella, Microsoft's Chief Executive Officer, and Amy Hood, Microsoft's Chief Financial Officer. On the Microsoft Investor Relations website you can find our earnings press release and financial summary slide deck. We will post the transcript of today's call. Unless otherwise specified, we will be referring to non-GAAP metrics on this call."
+  },
+  {
+    "speaker_name": "Brett Iversen",
+    "speaker_role": "Investor Relations",
+    "section": "prepared",
+    "text": "Quickly, I need to advise you that today's call may include forward-looking statements, which are based on current expectations and assumptions and are subject to risks and uncertainties. Actual results could differ materially from those discussed today. Factors that could cause or contribute to such differences include those discussed in our SEC filings, including our Form 10-K. Please also see our press release for more information on the non-GAAP financial measures discussed on this call. I will now turn the call over to Satya."
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Thank you, Brett, and good afternoon everyone. We had a very strong Q2 with total revenue of $69.6 billion, up 12 percent year over year. Our Microsoft Cloud revenue reached $40.9 billion, growing 21 percent. These results demonstrate the breadth and depth of our platform and the compounding value we are delivering to customers across every industry."
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Azure and other cloud services grew 29 percent in constant currency this quarter. We are seeing accelerating adoption as enterprises move more of their workloads to Azure. The combination of Azure's core infrastructure, data services, and AI capabilities is proving to be a compelling platform for digital transformation at scale."
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Microsoft Copilot continues to be a fundamental shift in how people work. We now have over 70,000 organizations using Microsoft 365 Copilot, up from 40,000 last quarter. Daily active usage is growing faster than we expected. Customers who deploy Copilot broadly are reporting 30 to 40 percent improvements in task completion time on high-value workflows."
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "On AI infrastructure, we are investing aggressively and we believe this is exactly the right moment. Our capital expenditure in Q2 was $22.6 billion, the majority of which is for cloud and AI infrastructure. We are building for a multi-year demand curve. Every major enterprise we talk to has a multi-year AI roadmap that requires the compute and data platform we are building."
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "GitHub Copilot now has 1.8 million paid subscribers. In Q2 alone, developers using GitHub Copilot wrote over 40 percent of the code in repositories where it is enabled. This is transforming software development productivity at a fundamental level and represents a significant expansion of our developer platform."
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Dynamics 365 and Power Platform continue to grow strongly. Dynamics 365 revenue grew 19 percent year over year. We are winning competitive deals against Salesforce and SAP as customers look to consolidate onto a single platform that spans ERP, CRM, and AI-native business applications. Our integration with Copilot across all Dynamics workloads is a significant differentiator."
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "Gaming had a solid quarter, with Xbox content and services revenue growing 2 percent. The integration of Activision Blizzard is proceeding well. We now see the benefit of having Call of Duty, World of Warcraft, and our mobile gaming portfolio under one roof. Game Pass continues to expand its subscriber base and we are optimistic about the content pipeline for the second half of the fiscal year."
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "On organizational efficiency: as part of our ongoing efforts to align our cost structure with our strategic priorities, we undertook a restructuring in Q2 that affected approximately 3 percent of our global workforce. These were difficult decisions and we are committed to supporting affected employees through this transition. The savings will be reinvested into our highest-growth areas, primarily cloud and AI."
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "prepared",
+    "text": "We are seeing very strong pipeline momentum across all geographies. In particular, the U.S. federal government opportunity in AI and cloud is larger than at any prior point in our history. Our Azure Government Cloud now serves 17 cabinet-level agencies. I am very optimistic about our position as we head into the second half of fiscal 2025."
+  },
+  {
+    "speaker_name": "Amy Hood",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "Thank you, Satya. Q2 revenue was $69.6 billion, increasing 12 percent and 15 percent in constant currency. Operating income was $31.7 billion, growing 17 percent. Operating margin expanded to 45.6 percent, up approximately 2 points year over year. Earnings per share was $3.23, increasing 10 percent. These results were above the high end of our guidance across all major metrics."
+  },
+  {
+    "speaker_name": "Amy Hood",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "Productivity and Business Processes segment revenue was $29.4 billion, growing 14 percent and 17 percent in constant currency. Office 365 Commercial revenue grew 16 percent driven by seat growth and ARPU expansion from Copilot. LinkedIn revenue grew 9 percent. Dynamics 365 revenue grew 19 percent in constant currency with strong new customer acquisition."
+  },
+  {
+    "speaker_name": "Amy Hood",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "Intelligent Cloud segment revenue was $25.5 billion, growing 19 percent and 22 percent in constant currency. Azure and other cloud services grew 29 percent in constant currency. Azure cloud revenue reached $35.1 billion on an annualized basis. Server products and cloud services revenue grew 17 percent. Our operating margin for this segment was 44.2 percent, reflecting efficiency gains even as we invest in capacity."
+  },
+  {
+    "speaker_name": "Amy Hood",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "More Personal Computing segment revenue was $14.7 billion, declining 2 percent, slightly below our expectations. Windows OEM revenue declined 4 percent, reflecting softer-than-expected PC demand in the consumer market. Search and news advertising revenue excluding traffic acquisition costs grew 21 percent. Xbox content and services grew 2 percent."
+  },
+  {
+    "speaker_name": "Amy Hood",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "Capital expenditures were $22.6 billion, which includes cash paid for property and equipment and finance leases. We remain committed to our capital allocation framework: investing in the business first, then returning capital to shareholders. We returned $9.7 billion to shareholders this quarter through dividends and share repurchases."
+  },
+  {
+    "speaker_name": "Amy Hood",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "For Q3 guidance: we expect Productivity and Business Processes revenue between $29.4 billion and $29.7 billion. Intelligent Cloud revenue between $25.9 billion and $26.2 billion. More Personal Computing revenue between $13.4 billion and $13.8 billion. Total company revenue between $68.7 billion and $69.7 billion. We expect operating margins to be approximately 44 to 45 percent. We expect Azure revenue growth to be between 31 and 32 percent in constant currency in Q3."
+  },
+  {
+    "speaker_name": "Amy Hood",
+    "speaker_role": "CFO",
+    "section": "prepared",
+    "text": "FX will be approximately neutral to total revenue growth in Q3 based on current rates. We expect diluted EPS to be between $3.13 and $3.17. Our tax rate for Q3 is expected to be approximately 18 percent. We feel confident in our ability to continue growing revenue and expanding margins while making the investments necessary to sustain our competitive position in cloud and AI."
+  },
+  {
+    "speaker_name": "Brett Iversen",
+    "speaker_role": "Investor Relations",
+    "section": "qa",
+    "text": "Thank you, Amy. We will now move to Q&A. For our earnings call today we are going to take questions from our sell-side analysts. Please limit your questions to one. Brett, please go ahead and introduce our first question."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our first question comes from Karl Keirstead of UBS. Your line is open."
+  },
+  {
+    "speaker_name": "Karl Keirstead",
+    "speaker_role": "Analyst - UBS",
+    "section": "qa",
+    "text": "Thanks very much. Satya, Amy — the capex number of $22.6 billion was quite high relative to street expectations. Can you help investors understand the trajectory of capital spending? Are we at or near peak, or should we expect capex to remain at these levels or even grow further? There's been a lot of debate about AI infrastructure ROI and I think investors want to understand your conviction here."
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "qa",
+    "text": "Karl, I appreciate the question. We look at this very carefully. The demand signals we see from enterprises deploying AI workloads are clear and growing. Every large enterprise has a multi-year AI roadmap and they want to build on Azure. When we see that demand, we need to be prepared. Lead times for data center construction and GPU procurement are long. We have to make commitments 18 to 24 months ahead. We are highly confident in this demand trajectory."
+  },
+  {
+    "speaker_name": "Amy Hood",
+    "speaker_role": "CFO",
+    "section": "qa",
+    "text": "I would add that the mix of capex matters — the majority is going to long-lived infrastructure like servers and buildings that generate returns over many years. When you look at our Azure revenue growth of 29 percent, we believe we are seeing very attractive returns on these investments. We are not going to disclose a specific capex outlook, but we expect to continue investing at levels commensurate with demand."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from Mark Moerdler of Bernstein. Your line is open."
+  },
+  {
+    "speaker_name": "Mark Moerdler",
+    "speaker_role": "Analyst - Bernstein",
+    "section": "qa",
+    "text": "Thank you. I want to ask about the competitive dynamics in cloud infrastructure specifically. AWS re:Invent showed a strong set of new AI features from Amazon. Google Cloud has been gaining share in the AI developer community. How do you think about Microsoft's competitive position in Azure relative to AWS and Google Cloud over the next 12 to 18 months?"
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "qa",
+    "text": "We feel very good about our position. Our partnership with OpenAI gives us exclusive access to the most capable frontier models. Azure OpenAI Service has become the default way enterprises access frontier AI. Beyond that, our data platform — Azure Data, Fabric, Synapse — is deeply integrated with the AI capabilities. And the breadth of our platform across productivity, developer tools, and business applications means the switching costs for our customers are significant. We win when we compete on the full platform."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from Brent Thill of Jefferies. Your line is open."
+  },
+  {
+    "speaker_name": "Brent Thill",
+    "speaker_role": "Analyst - Jefferies",
+    "section": "qa",
+    "text": "Satya, there's increasing regulatory scrutiny of Microsoft in Europe, particularly around Teams bundling following the EU investigation and the Activision acquisition review. Can you give us an update on the regulatory environment and whether you see any material risk to your business model in Europe?"
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "qa",
+    "text": "We are engaged constructively with regulators in Europe and globally. We have made commitments around Teams unbundling in Europe and we are working through the process. We take our compliance obligations seriously and we have a track record of working cooperatively with regulators. I'm not going to comment on any specific ongoing proceedings but I will say that our European business remains strong and we continue to invest there."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from Brad Zelnick of Deutsche Bank. Your line is open."
+  },
+  {
+    "speaker_name": "Brad Zelnick",
+    "speaker_role": "Analyst - Deutsche Bank",
+    "section": "qa",
+    "text": "Amy, I want to ask about the restructuring charge and the workforce reduction. Can you quantify the savings expected and the timeframe, and how should we think about the impact on operating margins going forward?"
+  },
+  {
+    "speaker_name": "Amy Hood",
+    "speaker_role": "CFO",
+    "section": "qa",
+    "text": "The restructuring was about $800 million in charges this quarter. The annualized savings are expected to be in the range of $1.5 billion, primarily in the Productivity and Business Processes segment. We expect to see the full run-rate savings by the end of FY25. This is part of our ongoing commitment to operating leverage — we are rigorous about reinvesting savings into the highest-ROI areas, which today means cloud infrastructure and AI product development."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from Raimo Lenschow of Barclays. Your line is open."
+  },
+  {
+    "speaker_name": "Raimo Lenschow",
+    "speaker_role": "Analyst - Barclays",
+    "section": "qa",
+    "text": "Thank you. On Copilot — you mentioned 70,000 organizations but I want to understand the depth of adoption. Are customers deploying broadly across all seats or is this still early pilots? And what's the NRR profile looking like for Copilot deals from early cohorts?"
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "qa",
+    "text": "We are genuinely excited about the adoption trajectory. What we are seeing is a clear maturation pattern — customers start with pilots of 50 to 500 seats, see measurable productivity gains, and then expand to broader deployments. Our cohort data shows that customers who deployed in Q1 of calendar 2024 have on average doubled their seat count by now. The NRR for Copilot is above 130 percent, which is the strongest we have seen for any Microsoft product at this stage of its lifecycle."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from Kirk Materne of Evercore ISI. Your line is open."
+  },
+  {
+    "speaker_name": "Kirk Materne",
+    "speaker_role": "Analyst - Evercore ISI",
+    "section": "qa",
+    "text": "Satya, Azure growth deceleration from previous quarters has been a topic of debate. This quarter you printed 29 percent. Given the capex you are putting in, can you give us your confidence level that Azure growth can reaccelerate from here, and what are the key milestones we should watch?"
+  },
+  {
+    "speaker_name": "Satya Nadella",
+    "speaker_role": "CEO",
+    "section": "qa",
+    "text": "I am very confident about Azure's trajectory. The growth deceleration concern is not what we see in our pipeline or in our customer conversations. The limiting factor has been capacity, not demand. As we bring new data center capacity online in Q3 and Q4, we expect to see that acceleration. Amy guided to 31 to 32 percent Azure growth in Q3, which is a clear step up from this quarter."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "Our next question comes from Brad Sills of Bank of America. Your line is open."
+  },
+  {
+    "speaker_name": "Brad Sills",
+    "speaker_role": "Analyst - Bank of America",
+    "section": "qa",
+    "text": "Amy, I just want to make sure I understand the gaming segment correctly. Xbox content and services revenue only grew 2 percent this quarter despite having Activision in the portfolio for a full year now. What's the path to better growth in gaming, and should we be expecting meaningful acceleration?"
+  },
+  {
+    "speaker_name": "Amy Hood",
+    "speaker_role": "CFO",
+    "section": "qa",
+    "text": "Gaming is a content-driven business and growth is lumpy based on the release calendar. Q2 was a relatively lighter quarter for major titles. We have a strong second half lineup including major releases from both our first-party studios and Activision Blizzard. The Activision integration is tracking ahead of our internal plans on both the cost and revenue synergy side. We remain confident in the long-term gaming opportunity."
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "section": "qa",
+    "text": "That concludes our Q&A session. I will now turn the call back over to Brett Iversen."
+  },
+  {
+    "speaker_name": "Brett Iversen",
+    "speaker_role": "Investor Relations",
+    "section": "prepared",
+    "text": "Thank you all for joining us today. A replay of today's call will be available on our Investor Relations website. We look forward to speaking with you again next quarter. Thank you, and goodbye."
+  }
+]

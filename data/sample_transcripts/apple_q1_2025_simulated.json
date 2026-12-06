@@ -1,0 +1,506 @@
+[
+  {
+    "speaker_name": "Suhasini Chandramouli",
+    "speaker_role": "Investor Relations",
+    "text": "Good afternoon and welcome to Apple's first fiscal quarter 2025 earnings conference call. Today's call contains forward-looking statements that involve risks and uncertainties. Actual results may differ materially from those described. Please refer to our most recent Form 10-K and subsequent filings with the SEC for more information.",
+    "section": "opening"
+  },
+  {
+    "speaker_name": "Suhasini Chandramouli",
+    "speaker_role": "Investor Relations",
+    "text": "With me today are Tim Cook, Apple's CEO, and Kevan Parekh, Apple's CFO. I'll now turn the call over to Tim.",
+    "section": "opening"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Thank you, Suhasini, and thanks to everyone for joining us today. We are very pleased to report another record-setting quarter. Revenue came in at $124.3 billion, up 4 percent year over year, and we set all-time records in many of our product and service categories.",
+    "section": "prepared_remarks_ceo"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "iPhone was the star of the quarter. We saw tremendous customer demand for iPhone 16 lineup, driven by Apple Intelligence features that are resonating strongly with our installed base. We set an all-time record for iPhone revenue and gained switching customers at one of the highest rates we've seen.",
+    "section": "prepared_remarks_ceo"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Apple Intelligence continues to be a key differentiator for us. We have now rolled out Apple Intelligence features in over 40 languages and regions, and the response has been extraordinary. The integration of AI capabilities across iPhone, iPad, and Mac is something only Apple can do at this level of quality and privacy.",
+    "section": "prepared_remarks_ceo"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Services had another phenomenal quarter with revenue of $26.3 billion, up 14 percent year over year. This reflects growth across every category — App Store, Apple TV+, Apple Music, iCloud, and Apple Arcade. We now have over 1.1 billion paid subscriptions across our platform.",
+    "section": "prepared_remarks_ceo"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Mac delivered record revenue this quarter, fueled by the new M4-powered Mac lineup. Customers upgrading from Intel Macs drove strong demand, and we saw particular strength in the enterprise segment as organizations embrace the performance and battery life of Apple Silicon.",
+    "section": "prepared_remarks_ceo"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Wearables, Home, and Accessories came in at $11.7 billion. AirPods Pro with hearing health features has been one of our most talked-about products this cycle, and we are very encouraged by the engagement we are seeing with Apple Watch health features.",
+    "section": "prepared_remarks_ceo"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "I want to spend a moment on China. We continue to operate in a dynamic and competitive environment in Greater China. While we did see year-over-year improvement in the most recent quarter, the macro environment remains uncertain and the competitive landscape is intense. We are taking a measured and thoughtful approach as we navigate these conditions.",
+    "section": "prepared_remarks_ceo"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "We also expanded our partnership with Google around on-device AI features, which we believe will meaningfully enhance the experience for our users while keeping privacy at the forefront. Additionally, our collaboration with OpenAI on ChatGPT integration within Siri has seen strong adoption.",
+    "section": "prepared_remarks_ceo"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Our retail and online store teams delivered outstanding results this holiday season, and I want to thank every Apple team member around the world for their dedication. Now I'll hand it over to Kevan to walk you through the financial details.",
+    "section": "prepared_remarks_ceo"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Thank you, Tim. Good afternoon, everyone. We are very pleased to report record first quarter results. Total net revenue was $124.3 billion, up 4 percent year over year, with growth in both Products and Services segments.",
+    "section": "prepared_remarks_cfo"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Gross margin was 46.9 percent for the quarter, up 60 basis points from a year ago. Products gross margin was 39.4 percent and Services gross margin was 75.1 percent. We continue to see the favorable mix shift toward higher-margin Services driving overall margin expansion.",
+    "section": "prepared_remarks_cfo"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "iPhone revenue was $69.1 billion, up 1.9 percent year over year. Mac revenue was $8.0 billion, up 15 percent year over year, a new all-time record. iPad revenue was $8.1 billion, which was up 15 percent. Wearables, Home, and Accessories revenue was $11.7 billion.",
+    "section": "prepared_remarks_cfo"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Services revenue was $26.3 billion, up 14 percent year over year, and we achieved record gross margin in Services as well. We ended the quarter with 1.1 billion paid subscriptions, up 150 million from a year ago.",
+    "section": "prepared_remarks_cfo"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Operating income was $46.9 billion and operating margin was 37.7 percent. Net income was $36.3 billion, or $2.40 per diluted share, up 7 percent year over year. We generated $29.7 billion in operating cash flow during the quarter.",
+    "section": "prepared_remarks_cfo"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "We returned over $30 billion to shareholders during the quarter, including $3.8 billion in dividends and equivalents and $26 billion through open market repurchases. We continue to be on track with our commitment to reach a net cash neutral position over time.",
+    "section": "prepared_remarks_cfo"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "I do want to note that foreign exchange continues to be a headwind for us. On a constant currency basis, total revenue growth would have been approximately 200 basis points higher. We saw meaningful FX headwinds particularly in Japan, Europe, and several emerging markets.",
+    "section": "prepared_remarks_cfo"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Looking ahead to our fiscal second quarter, we expect revenue to be in the range of $89 to $93 billion. We expect gross margin to be between 46.5 and 47.5 percent. We anticipate operating expenses between $14.9 and $15.1 billion. We expect the tax rate to be approximately 24 percent.",
+    "section": "prepared_remarks_cfo"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Our guidance assumes that the macroeconomic outlook doesn't worsen from current conditions. We remain confident in our business fundamentals and in the long-term opportunity ahead of us. Now let's open it up for questions. Suhasini?",
+    "section": "prepared_remarks_cfo"
+  },
+  {
+    "speaker_name": "Suhasini Chandramouli",
+    "speaker_role": "Investor Relations",
+    "text": "Thank you, Kevan. We ask that you please limit yourself to one question. Operator, can you please open the line for questions?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Certainly. Our first question comes from Erik Woodring of Morgan Stanley. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Erik Woodring",
+    "speaker_role": "Analyst - Morgan Stanley",
+    "text": "Great, thank you. Tim, iPhone came in slightly below some expectations despite strong Apple Intelligence rollout. Can you talk about the demand signals you're seeing for iPhone 16 relative to prior cycles, and whether Apple Intelligence is driving incremental upgrades or is that still ahead of us?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Thanks, Erik. We are very pleased with iPhone performance this quarter. When I look at the data, what I see is that we set an all-time record for iPhone revenue and the upgrade rate among our existing installed base was very strong. Apple Intelligence features are resonating — customer satisfaction scores are at some of the highest levels we have ever measured. We are in the early innings of the AI upgrade cycle and we feel very good about what's ahead.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Samik Chatterjee of JP Morgan. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Samik Chatterjee",
+    "speaker_role": "Analyst - JP Morgan",
+    "text": "Hi, thanks for taking my question. I wanted to ask about the Services trajectory. You grew 14 percent this quarter. Is that a sustainable pace? And are there specific Services categories that are accelerating or decelerating into the March quarter?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Thanks, Samik. We are very pleased with the Services performance and we continue to see strong engagement across the board. App Store and advertising were particularly strong this quarter. We don't guide by segment, but I'd say the underlying drivers — installed base growth, engagement, and subscription momentum — all remain intact. We feel good about the trajectory.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Ben Reitzes of Melius Research. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Ben Reitzes",
+    "speaker_role": "Analyst - Melius Research",
+    "text": "Thanks. Tim, there's been a lot of discussion about the regulatory environment and potential tariffs. Can you help us understand how exposed Apple's supply chain is to any potential tariff changes, and whether you are making any contingency plans?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "We are obviously monitoring the situation very closely. I would note that we have been actively diversifying our supply chain over the past several years and we now manufacture in many countries including the United States, India, Vietnam, and others. I don't want to speculate on specific regulatory outcomes, but I can say we are well-positioned relative to where we were a few years ago. We'll continue to take a thoughtful approach.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Wamsi Mohan of Bank of America. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Wamsi Mohan",
+    "speaker_role": "Analyst - Bank of America",
+    "text": "Thank you. Kevan, can you give us a bit more color on gross margin? You came in at 46.9 percent this quarter. Given the FX headwinds and mix dynamics, how should we think about the sustainability of margins above 46 percent going forward?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Thanks, Wamsi. We guided Q2 gross margin at 46.5 to 47.5 percent, and I think that reflects our confidence in the durability of our margin profile. The Services mix shift continues to be a tailwind. On the product side, we've seen cost improvements across the component stack. FX is a real headwind — about 30 basis points in Q1 alone — but we feel like we've been navigating it well. We remain committed to expanding margins over time.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from David Vogt of UBS. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "David Vogt",
+    "speaker_role": "Analyst - UBS",
+    "text": "Thanks. Tim, can you give us an update on China? The competitive environment there has been challenging with Huawei and local players gaining ground. Are you seeing stabilization, or are the headwinds intensifying? And what gives you confidence that Apple can hold its position in that market?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "China is a market we care deeply about and we've been operating there for a long time. I'll be honest with you — the environment is challenging. We face strong local competition, and the macroeconomic backdrop there remains uncertain. Consumer confidence has not fully recovered and that is weighing on premium device demand broadly. We are working hard to bring Apple Intelligence features to Chinese customers, though that involves navigating a different regulatory environment. It's a situation we're watching very carefully and I don't want to sugarcoat the challenges.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Krish Sankar of TD Cowen. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Krish Sankar",
+    "speaker_role": "Analyst - TD Cowen",
+    "text": "Thanks for taking my question. Can you talk about the competitive dynamics in the premium smartphone market? Specifically, how do you think about Samsung's Galaxy AI features and Google Pixel as competitive threats, and how does Apple Intelligence differentiate Apple in this context?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "We obviously pay attention to what Samsung and Google are doing — they are talented competitors. But what I keep coming back to is the integration advantage that Apple has. When you control the silicon, the software, the services, and the device, you can create experiences that are simply not possible any other way. Apple Intelligence is deeply woven into the OS in a way that AI features bolted onto Android just aren't. Our customers are telling us this matters, and our switching data backs that up.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Shannon Cross of CrossResearch. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Shannon Cross",
+    "speaker_role": "Analyst - CrossResearch",
+    "text": "Hi, thank you. I wanted to ask about the Vision Pro. You launched it a year ago. Can you give us a sense of how the product is evolving and whether you see a clearer path to mass market adoption? There's been some concern about the trajectory given the price point.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Vision Pro is a product we believe in enormously. The developer ecosystem is growing and the use cases in enterprise are incredibly compelling. That said, I recognize that the current product is not for everyone at its price point. We are learning a tremendous amount with each customer interaction and that learning is informing everything we do in spatial computing going forward. I'm not going to get into our product roadmap, but I will say that we see spatial computing as a transformational platform.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Jim Suva of Citigroup. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Jim Suva",
+    "speaker_role": "Analyst - Citigroup",
+    "text": "Thank you. Kevan, the Q2 revenue guidance of $89 to $93 billion — can you help us understand what's embedded in terms of iPhone units and how confident you are in that range given the FX headwinds you mentioned?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Jim, we don't guide by product. What I'll say is that the guidance range reflects our current visibility into demand and the FX environment. As I mentioned, FX alone is about a 150 basis point headwind on revenue growth in Q2. That is a real impact that we are managing. We've set the range to account for the uncertainty inherent in the macro environment, and we feel the range is appropriately calibrated.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Richard Kramer of Arete Research. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Richard Kramer",
+    "speaker_role": "Analyst - Arete Research",
+    "text": "Thanks. Apple's regulatory situation in Europe has been escalating — DMA compliance, App Store investigations. Can you give us a sense of the financial exposure, and whether there are business model changes that might be required?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "We take our regulatory obligations very seriously and we've been working constructively with regulators in Europe and elsewhere. We've made significant changes to comply with the DMA and we'll continue to do so. I do want to note that some of the proposed remedies would undermine privacy and security protections that our users rely on, and we will continue to make that case. The financial exposure from ongoing investigations is something we disclose in our filings, but it's not something I'd characterize as a major risk to our business model.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Harsh Kumar of Piper Sandler. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Harsh Kumar",
+    "speaker_role": "Analyst - Piper Sandler",
+    "text": "Hi, good afternoon. Tim, I want to go back to Apple Intelligence. Which specific features are driving the most engagement? And is there any data you can share on how AI features are influencing upgrade decisions?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Writing tools have been incredibly popular — people are using them constantly across Mail, Notes, and Messages. Notification summaries are another one that users tell us they can't imagine living without once they've tried it. Priority notifications in Mail. And of course the integration with ChatGPT through Siri has been extremely well-received. On the upgrade side, I'll say that in our surveys, Apple Intelligence features rank as a top reason for considering an upgrade among people who are in the market for a new phone.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Amit Daryanani of Evercore. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Amit Daryanani",
+    "speaker_role": "Analyst - Evercore",
+    "text": "Thanks a lot. Kevan, the capital return program — you returned $30 billion this quarter. With your net cash position, how should we think about the buyback pace going forward, and is there any update on the dividend?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Thanks, Amit. We returned over $30 billion in Q1 through buybacks and dividends, and we remain firmly committed to returning capital to shareholders. Our goal to reach net cash neutral over time hasn't changed. We'll assess our capital allocation each quarter based on cash generation, our investment needs, and market conditions. We're not going to pre-announce dividend changes, but I'd point to our consistent track record of returning capital as the best guide.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Aaron Rakers of Wells Fargo. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Aaron Rakers",
+    "speaker_role": "Analyst - Wells Fargo",
+    "text": "Yes, thank you. Tim, as you think about AI infrastructure buildout broadly — the hyperscalers are spending massively on compute. Is there an opportunity for Apple to benefit from that as a component supplier or in any indirect way? How does Apple participate in the AI infrastructure wave?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Apple's role in AI is primarily at the edge — on device. That said, our Private Cloud Compute architecture means we do have a server-side component to Apple Intelligence, and we are investing significantly in that infrastructure. I think about us as a different kind of AI company: one where the AI makes your personal device smarter while protecting your privacy, as opposed to a cloud-first model. We think that positioning is actually a significant advantage as consumers become more aware of what happens with their data.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Toni Sacconaghi of Bernstein. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Toni Sacconaghi",
+    "speaker_role": "Analyst - Bernstein",
+    "text": "Thank you. I want to push a little harder on China. Revenue in Greater China was down significantly for several consecutive quarters before stabilizing. What specifically is different now, and can you give us any sense of whether Apple Intelligence could actually be a growth driver in China given the regulatory hurdles you mentioned?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "Look, I'm not going to give you a rosy picture that doesn't match reality. The Greater China business has faced significant headwinds — macro weakness, intense local competition, and an Apple Intelligence rollout that has moved more slowly there for regulatory reasons. What gives me some encouragement is that we've seen a sequential improvement and we have a strong brand in China that has been built over many years. But I would be misleading you if I told you we have this fully figured out. It remains one of the areas I spend the most time on, and we are working very hard to turn it around.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Katy Huberty of Morgan Stanley. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Katy Huberty",
+    "speaker_role": "Analyst - Morgan Stanley",
+    "text": "Hi, thank you. Kevan, last question on margins — your Services margin was 75.1 percent this quarter. As Services grows as a mix of revenue, is there any structural ceiling on Services gross margin, or is there further upside from here?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Katy, we're very pleased with Services margins. The nature of our Services business means that as we scale, we see operating leverage — particularly in the App Store, Apple Music, and iCloud, which have very low marginal cost of delivery. That said, we are also investing to grow newer services that are not yet at maturity, and that investment does temper the overall margin somewhat. I think there is continued upside but it won't be linear. We manage the business for long-term health, not short-term margin maximization.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Chris Caso of Wolfe Research. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Chris Caso",
+    "speaker_role": "Analyst - Wolfe Research",
+    "text": "Thanks. Tim, can you talk about the India opportunity? You've been expanding your retail presence there and we've seen strong iPhone demand in India. How significant could India be as a growth market for Apple over the next few years?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "India is an incredibly exciting market for us and we set a revenue record there in Q1. We now have Apple Stores in Mumbai and Delhi and the response from Indian customers has been extraordinary. The middle class in India is growing rapidly and as they upgrade their devices, Apple is very well-positioned. We are also manufacturing iPhones in India now at scale, which gives us both supply chain resilience and a deeper connection to that market. I am very bullish on India.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Steve Milunovich of SystematicAlpha. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Steve Milunovich",
+    "speaker_role": "Analyst - SystematicAlpha",
+    "text": "Thank you. I want to ask about the longer-term AI monetization story. Does Apple have a plan to directly monetize Apple Intelligence — whether through subscriptions, premium tiers, or other mechanisms — or is AI purely a device-driver strategy?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "I think about Apple Intelligence as fundamental to the Apple ecosystem experience. Right now it's included with our devices and OS updates, and we think that's the right approach to drive adoption and demonstrate value. Whether there are premium AI experiences that could be offered in the future is something we'll continue to think about, but I don't have anything specific to announce today. What I can say is that Apple Intelligence is making our devices more indispensable, and that drives loyalty and upgrading — which is a very valuable outcome for us.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Kyle McNealy of Jefferies. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Kyle McNealy",
+    "speaker_role": "Analyst - Jefferies",
+    "text": "Hi, thanks. Kevan, the operating expense guidance of $14.9 to $15.1 billion implies continued investment in R&D. Can you break out where the incremental R&D spending is going — is it primarily AI, or are there other areas seeing significant investment?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "We don't break out R&D by project area, Kyle, but I'll say that AI and machine learning are clearly a significant priority. Silicon development also remains a core investment area for us — the M and A-series chips are absolutely central to everything we do. Beyond those, we continue to invest broadly in the product pipeline. Our R&D investment philosophy is to focus on areas where we can create differentiation that no one else can match.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Tyler Radke of Citi. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tyler Radke",
+    "speaker_role": "Analyst - Citi",
+    "text": "Thank you. Tim, I want to ask a broader question about the AI ecosystem. Siri has historically lagged competitors. With all the investments in Apple Intelligence, do you feel Siri is now competitive with Google Assistant and Amazon Alexa? And what's the timeline for the more agentic Siri capabilities you previewed?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "We are not satisfied with where Siri is today relative to where we want it to be. I want to be straightforward about that. The personal context features — where Siri understands your calendar, your messages, your photos, and can act on your behalf across apps — those are features we are working hard to get right. The delay has been frustrating for us, and I know it has been frustrating for some of our customers and developers as well. We will deliver these capabilities, but we are committed to doing it in a way that meets Apple's bar for quality and privacy. That takes the time it takes.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our next question comes from Rod Hall of Goldman Sachs. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Rod Hall",
+    "speaker_role": "Analyst - Goldman Sachs",
+    "text": "Thanks. Kevan, just to clarify on Q2 guidance — the $89 to $93 billion range is a pretty wide range relative to historical. Is that additional uncertainty due to China, FX, tariff risk, or some combination? Just trying to understand what's driving the wider-than-usual band.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Kevan Parekh",
+    "speaker_role": "CFO",
+    "text": "Rod, the range reflects genuine uncertainty in several dimensions simultaneously — FX volatility, macro conditions in key markets, and yes, some uncertainty around China. We also have less visibility than usual given the evolving trade policy environment. We think the range honestly represents our current state of knowledge, and we'd rather give you a range we're confident in than a narrow estimate we can't stand behind.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Suhasini Chandramouli",
+    "speaker_role": "Investor Relations",
+    "text": "We have time for one more question. Operator?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "Our final question comes from Andrew Gardiner of Barclays. Your line is open.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Andrew Gardiner",
+    "speaker_role": "Analyst - Barclays",
+    "text": "Thank you. Tim, as a final question — looking out 12 to 18 months, what do you see as the single biggest opportunity and the single biggest risk to Apple's business?",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Tim Cook",
+    "speaker_role": "CEO",
+    "text": "The biggest opportunity is Apple Intelligence and the upgrade cycle it enables. We are at the very beginning of a multi-year AI-driven supercycle, and Apple is uniquely positioned with our silicon, software integration, and 2.2 billion active devices. That's a massive opportunity. On the risk side — and I want to be candid here — the geopolitical environment creates uncertainty that is genuinely difficult to predict or fully hedge against. Whether it's China market dynamics, trade policy, or regulatory actions in multiple jurisdictions simultaneously, these are external variables that we manage around but cannot fully control. We stay focused on what we can control: making great products, delighting customers, and growing the ecosystem.",
+    "section": "qa"
+  },
+  {
+    "speaker_name": "Suhasini Chandramouli",
+    "speaker_role": "Investor Relations",
+    "text": "Thank you, Tim, and thank you, Kevan. A replay of today's call will be available on our Investor Relations website. We look forward to speaking with you again in April. Thanks and have a great evening.",
+    "section": "closing"
+  },
+  {
+    "speaker_name": "Operator",
+    "speaker_role": "Operator",
+    "text": "This concludes today's conference call. Thank you for your participation. You may now disconnect.",
+    "section": "closing"
+  }
+]
