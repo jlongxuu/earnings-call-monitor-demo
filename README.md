@@ -2,6 +2,14 @@
 
 Real-time multi-stream earnings call monitoring tool for fundamental equity analysts at hedge funds.
 
+## Demo
+
+Switch between Apple, Microsoft and NVIDIA earnings calls while they replay in parallel. Click an alert to jump to the line that triggered it.
+
+![Switching between three earnings call transcripts](demo/earnings-call-monitor.gif)
+
+[Download the 24-second demo (MP4)](https://github.com/jlongxuu/earnings-call-monitor-demo/raw/refs/heads/main/demo/earnings-call-monitor.mp4)
+
 ## What it does
 
 - Monitors multiple earnings calls simultaneously by ingesting live transcript streams.
