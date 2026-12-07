@@ -2,11 +2,11 @@
 
 Earnings Call Monitor helps fundamental equity analysts and discretionary traders at hedge funds follow several earnings calls at once.
 
-During earnings season, two companies you cover can hold calls at the same time. While you're listening to one management team, the other might cut its revenue forecast or explain why margins are falling. You want to catch that comment while there's still time to hear the follow-up questions.
+During earnings season, two or more companies in the same industry can hold calls at the same time (happened a lot during my last internship!). While the analyst is listening to one management team, the other might cut its revenue forecast or explain why margins are falling. The analyst needs to catch that comment while there's still time to hear the follow-up questions.
 
 A systematic strategy can trade automatically when a predefined signal fires. For a discretionary trader, the edge comes from judging what management's comments mean for the business and what the market has already priced in. A company can cut its forecast and still see its stock rise if investors were expecting a bigger cut.
 
-Earnings Call Monitor automates the transcript monitoring. It flags passages using rules you set for each company and takes you straight to the quote. The decision to trade stays with the trader.
+Earnings Call Monitor automates the transcript monitoring. It flags passages using rules analysts set for each company and takes them straight to the quote. The decision to trade stays with the trader.
 
 ## Demo
 
@@ -33,7 +33,7 @@ pip install -r requirements.txt
 
 ## Configuration
 
-Copy `config/example_alert_rules.json` and customize the `AlertRule` entries for your target company and event. Load the config as a `MonitorConfig` via `src/models/schemas.py`.
+Copy `config/example_alert_rules.json` and customize the `AlertRule` entries for the company and events the analyst wants to track. Load the config as a `MonitorConfig` via `src/models/schemas.py`.
 
 ## Project structure
 
