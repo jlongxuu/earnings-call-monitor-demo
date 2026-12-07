@@ -1,6 +1,10 @@
 # Earnings Call Monitor
 
-Real-time multi-stream earnings call monitoring tool for fundamental equity analysts at hedge funds.
+Earnings Call Monitor helps fundamental equity analysts and discretionary traders at hedge funds follow several earnings calls at once.
+
+During earnings season, two companies you cover can hold calls at the same time. While you're listening to one management team, the other might cut its revenue forecast or explain why margins are falling. You want to catch that comment while there's still time to hear the follow-up questions.
+
+The monitor flags passages using rules you set for each company. Click an alert to see the quote in context. You can then judge whether it changes your view of the business, how much the market already expected, and whether it's worth acting on.
 
 ## Demo
 
