@@ -4,7 +4,9 @@ Earnings Call Monitor helps fundamental equity analysts and discretionary trader
 
 During earnings season, two companies you cover can hold calls at the same time. While you're listening to one management team, the other might cut its revenue forecast or explain why margins are falling. You want to catch that comment while there's still time to hear the follow-up questions.
 
-The monitor flags passages using rules you set for each company. Click an alert to see the quote in context. You can then judge whether it changes your view of the business, how much the market already expected, and whether it's worth acting on.
+A systematic strategy can trade automatically when a predefined signal fires. For a discretionary trader, the edge comes from judging what management's comments mean for the business and what the market has already priced in. A company can cut its forecast and still see its stock rise if investors were expecting a bigger cut.
+
+Earnings Call Monitor automates the transcript monitoring. It flags passages using rules you set for each company and takes you straight to the quote. The decision to trade stays with the trader.
 
 ## Demo
 
