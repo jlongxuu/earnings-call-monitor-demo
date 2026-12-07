@@ -18,7 +18,7 @@ Switch between Apple, Microsoft and NVIDIA earnings calls while they replay in p
 
 ## What it does
 
-- Monitors multiple earnings calls simultaneously by ingesting live transcript streams.
+- Replays up to three saved earnings call transcripts in parallel with a shared alert feed.
 - Detects important events through a 3-layer pipeline:
   - **Layer 0** — Structural/regex: speaker changes, numeric thresholds, keyword matching (fast, deterministic)
   - **Layer 1** — Keyword + sentiment NLP: contextual keyword scoring, sentiment shift detection
@@ -27,13 +27,24 @@ Switch between Apple, Microsoft and NVIDIA earnings calls while they replay in p
 
 ## Quickstart
 
+Run the dashboard from the repository root.
+
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+python -m streamlit run src/ui/dashboard.py
 ```
+
+Open the local URL printed in the terminal. Set **Number of streams** to **3**, leave **Use Mock LLM** enabled, and click **Start** to replay the Apple, Microsoft, and NVIDIA samples. The demo runs without an API key.
+
+For a terminal-only run through the Apple sample, use `python -m src.demo_runner`.
 
 ## Configuration
 
-Copy `config/example_alert_rules.json` and customize the `AlertRule` entries for the company and events the analyst wants to track. Load the config as a `MonitorConfig` via `src/models/schemas.py`.
+Each call has an alert config selected in the dashboard. The [Apple config](config/example_alert_rules.json) shows how to set rules for events such as guidance changes, margin figures, and competitor mentions. To add a config, copy it in `config/` and edit the `alert_rules` list. Give each parallel call a unique `stream_id` and update any rules scoped to that ID.
+
+## Connecting live calls
+
+The dashboard currently starts from saved transcript files. Live monitoring would need either a live transcript feed or a way to capture the webcast audio and pass it to a streaming speech-to-text service. In either case, an adapter would turn the incoming text into [`TranscriptChunk`](src/models/schemas.py) objects with the call ID, timestamp, and speaker label, and feed them into the alert pipeline as they arrive. This integration is a next step.
 
 ## Project structure
 
@@ -46,5 +57,6 @@ src/pipeline/        # Orchestration and alert routing
 src/simulator/       # Transcript replay for local development
 src/ui/              # Dashboard
 config/              # Example alert rule configurations
+data/sample_transcripts/  # Simulated calls for local replay
 tests/               # Test suite
 ```
